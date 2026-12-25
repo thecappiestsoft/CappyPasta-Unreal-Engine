@@ -1,4 +1,4 @@
-/* KapiPasta - Unreal Engine: katalog węzłów Blueprint, kompilator i świat gry (działa w przeglądarce i w node) */
+/* CappyPasta - Unreal Engine: katalog węzłów Blueprint, kompilator i świat gry (działa w przeglądarce i w node) */
 (function (root) {
 'use strict';
 const WW = 1600, WH = 1000, SC = 2.5; // świat w cm, 1 px podglądu = 2,5 cm

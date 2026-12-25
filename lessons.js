@@ -1,4 +1,4 @@
-/* KapiPasta - Unreal Engine: lekcje, sceny, grafy startowe i rozwiązania, testy zachowania */
+/* CappyPasta - Unreal Engine: lekcje, sceny, grafy startowe i rozwiązania, testy zachowania */
 (function (root) {
 'use strict';
 const BP = root.BP || (typeof require !== 'undefined' ? require('./bp.js') : null);
