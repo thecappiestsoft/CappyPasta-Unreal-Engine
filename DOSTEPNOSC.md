@@ -14,16 +14,17 @@ Błędy WCAG w axe przed i po poprawkach: 262 → 170. Liczone łącznie na 76 e
 - [x] Sprawdzone okno ma nazwę, przejmuje fokus, zamyka się klawiszem Esc, oddaje fokus przyciskowi (2.4.3, 4.1.2)
 - [x] „Lista elementów” pokazuje węzły, piny i połączenia Blueprintu. Można z niej łączyć piny i usuwać węzły bez przeciągania (1.1.1, 2.5.7)
 - [x] Płótno z klawiatury: Page Down i Page Up chodzą po elementach, strzałki przesuwają, a czytnik słyszy nazwę i położenie (2.1.1, 4.1.3)
+- [x] Klawiatura na dalszych ekranach: skrypt przeszedł klawiszem Tab 19 ekranów. Nigdzie się nie zaciął, a każdy element ma nazwę (2.1.1, 2.1.2, 4.1.2)
+- [x] Okna: Esc zamyka sprawdzone okno (2.1.2)
+- [x] Cały kurs jest też po angielsku, w folderze `en/` (3.1.1). Rozwiązania wszystkich 37 lekcji przechodzą test w obu językach
 
 ## Do zrobienia
 
 - [ ] Test z NVDA i ręczny test klawiaturą.
-- [ ] Klawiatura na dalszych ekranach: skrypt sprawdził tylko ekran startowy i jedno okno.
 
 ## Znane ograniczenia
 
 - Piny w grafie są mniejsze niż 24 px, gdy graf jest oddalony. Można go przybliżyć albo łączyć piny z „Listy elementów”, gdzie przyciski są duże.
-- Kurs jest tylko po polsku.
 
 ## Zgłaszanie problemów
 
